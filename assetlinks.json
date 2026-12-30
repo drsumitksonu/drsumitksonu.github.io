@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.drsumitksonu.neurotrialvault",
+      "sha256_cert_fingerprints": [
+        "B6:AD:EC:5C:87:5C:12:0C:87:0C:F9:E3:A6:A7:E2:A9:C8:80:80:A5:5E:B0:3E:66:EA:DF:F0:60:AF:5C:EB:A0",
+        "4E:32:0B:DB:97:8D:F1:4D:FF:E3:B3:1B:8C:CD:01:DD:48:A0:0B:CF:30:7D:BC:E7:3C:A7:E1:74:69:CC:F9:47"
+      ]
+    }
+  }
+]
